@@ -79,6 +79,7 @@ The script will proceed through the extraction, transcription, and summarization
 ```
 
 5. Deactivate Environment
+
 After the process finishes, the run.sh script automatically deactivates the environment. If you run the Python script manually, remember to deactivate:
 
 ```Bash
