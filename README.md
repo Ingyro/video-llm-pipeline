@@ -76,13 +76,14 @@ The script will proceed through the extraction, transcription, and summarization
 * Keynote speaker discussed the shift to serverless architectures...
 * Action Item: Research cost implications of cloud migration for Q3...
 * Conclusion: The team must prioritize technical debt reduction.
-5. Deactivate Environment
 ```
+
+5. Deactivate Environment
 After the process finishes, the run.sh script automatically deactivates the environment. If you run the Python script manually, remember to deactivate:
-Bash
 
+```Bash
 deactivate
-
+```
 ## 🔍 Troubleshooting & Technical Notes
 
 **CUDA / Shared Library Issues (`LD_LIBRARY_PATH`)**
